@@ -29,7 +29,7 @@
 		<slf4j.version>2.0.20</slf4j.version>
 		
 		<!-- BEGINREDUCE -->
-		<cucumber.version>8.0.4</cucumber.version>
+		<cucumber.version>8.1.0</cucumber.version>
 		<!-- ENDREDUCE -->
 	</properties>
 
@@ -126,7 +126,7 @@
 		<dependency>
 			<groupId>tools.jackson.core</groupId>
 			<artifactId>jackson-databind</artifactId>
-			<version>3.2.4</version>
+			<version>3.3.0</version>
 		</dependency>
 	</dependencies>
 
@@ -152,7 +152,7 @@
 			<plugin>
 				<groupId>org.codehaus.mojo</groupId>
 				<artifactId>build-helper-maven-plugin</artifactId>
-				<version>3.6.2</version>
+				<version>3.8.0</version>
 				<executions>
 					<!-- ignorar error si eclipse senyala uno en este punto -->
 					<execution>
